@@ -1,0 +1,6 @@
+{
+  "name": "Kala Mark",
+  "description": "Exclusive 1-of-1 logo marketplace and custom brand identity studio. Original botanical, geometric, and bilingual marks sold strictly once.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

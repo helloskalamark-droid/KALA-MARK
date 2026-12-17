@@ -1,0 +1,853 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kala Mark — Exclusive Logo Marketplace &amp; Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c2098eee761a2b92===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D99B26',
+        'light-primary': '#950A1A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B8292F',
+        'light-on-primary-container': '#FFD3D0',
+        'light-secondary': '#7F5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDBA45',
+        'light-on-secondary-container': '#6F4B00',
+        'light-tertiary': '#005161',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006B7F',
+        'light-on-tertiary-container': '#9EE9FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#FFDAD7',
+        'light-on-surface-variant': '#5A403F',
+        'light-outline': '#8E706E',
+        'light-outline-variant': '#E2BEBC',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#FFB3AF',
+        'dark-primary': '#FFB3AF',
+        'dark-on-primary': '#68000D',
+        'dark-primary-container': '#B8292F',
+        'dark-on-primary-container': '#FFD3D0',
+        'dark-secondary': '#FDBA45',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#C08508',
+        'dark-on-secondary-container': '#342100',
+        'dark-tertiary': '#84D2E8',
+        'dark-on-tertiary': '#003641',
+        'dark-tertiary-container': '#006B7F',
+        'dark-on-tertiary-container': '#9EE9FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#5A403F',
+        'dark-on-surface-variant': '#E2BEBC',
+        'dark-outline': '#A98987',
+        'dark-outline-variant': '#5A403F',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#B4262D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-md': ['42px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .protected-preview { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+    .protected-preview img { pointer-events: none; -webkit-user-drag: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm text-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+          <svg class="w-8 h-8 text-light-primary" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="28" height="28" rx="8" stroke="currentColor" stroke-width="2.5"></rect>
+            <path d="M10 22L16 10L22 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="16" cy="18" r="2" fill="#D99B26"></circle>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Kala Mark</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Primary">
+          <a href="#logo-shop" aria-current="page" class="font-label text-label-lg text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Logo Shop</a>
+          <a href="../user-dashboard/UserDashboard.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">My Logos</a>
+          <a href="../cart-checkout/CartCheckout.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Cart (2)</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="hidden sm:flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-light-surface-container-low">
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Open for commissions" class="inline-block w-2.5 h-2.5 rounded-full bg-light-primary"></span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Daily drops active</span>
+          </div>
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openCommissionModal()" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 md:px-5 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Book Custom Logo</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Bold Typographic Hero + Inline Category Filter Bar -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-gutter-xl md:pt-section pb-gutter-xl">
+        <div class="flex flex-col gap-gutter-lg max-w-4xl">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+              <span data-design-text-token="label-sm">Fresh Daily Drops · 1-of-1</span>
+            </span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">New marks added daily · SVG · AI · EPS · 48h handover</span>
+          </div>
+
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Original brand marks, ready to own.</h1>
+
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Handcrafted botanical, geometric, and bilingual logos for independent founders and cafes. Fresh marks are published daily—each sold strictly once and adapted to your brand name.</p>
+        </div>
+
+        <!-- Inline Category Filter Bar -->
+        <div id="logo-shop" class="mt-gutter-xl pt-gutter-lg border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter logos by style">
+            <!-- COMPONENT: chip-filter-selected -->
+            <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-filter="all" aria-pressed="true" type="button" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">All Marks</span>
+              <span id="all-count-badge" class="font-mono text-mono-sm opacity-90 tabular-nums" data-design-text-token="mono-sm">6</span>
+            </button>
+
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-filter="today" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">New Today</span>
+              <span id="today-count-badge" class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">2</span>
+            </button>
+
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-filter="bilingual" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Bilingual</span>
+            </button>
+
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-filter="botanical" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Botanical</span>
+            </button>
+
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-filter="geometric" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Geometric</span>
+            </button>
+
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-filter="typographic" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Typographic</span>
+            </button>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <span id="visible-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Showing 6 of 6 marks</span>
+            <!-- COMPONENT: button-secondary -->
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="openUploadModal()" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-md hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span data-design-text-token="label-md">Add Daily Drop</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Asymmetric Gallery Grid of 6 Logos -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div id="logo-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+          <!-- Featured Card 1 (User's Uploaded Logo): spans 2 columns on desktop for asymmetric gallery rhythm -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="today bilingual botanical" class="logo-card lg:col-span-2 bg-light-surface-container-lowest rounded-lg p-6 shadow-[0_8px_24px_rgba(28,28,25,0.06)] grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-center hover:-translate-y-0.5 transition-transform duration-surface-enter ease-surface-enter">
+            <div class="protected-preview relative aspect-square w-full rounded-DEFAULT bg-light-surface-container-low overflow-hidden flex items-center justify-center p-4" oncontextmenu="return false">
+              <svg aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full z-10 text-light-on-surface opacity-15" viewBox="0 0 200 200" preserveAspectRatio="none">
+                <g transform="rotate(-24 100 100)" fill="currentColor" font-family="Fira Code, monospace" font-size="10" font-weight="600" letter-spacing="2">
+                  <text x="-10" y="35">KALA MARK · PREVIEW</text>
+                  <text x="10" y="80">KALA MARK · PREVIEW</text>
+                  <text x="-15" y="125">KALA MARK · PREVIEW</text>
+                  <text x="5" y="170">KALA MARK · PREVIEW</text>
+                </g>
+              </svg>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6ae1AHJXg2OVkfH1kW4DfnjnRtICaw4Rl97S54kk9sJcrk2AE_Ghx-NxRZsuSrXxRcktH09-DgXBVxZfRYEIsigNqKIFkDzp8YhTYNmP3fDtet-wM4Np903n2AKDEaE-gIFLZASttJP2sdRcK6bkhI2GTNC-pE1zPUSaxPchsR3YhxSkOGqugaenp1kErpn5cDUnKwOzy_VnG_AN43GQy3C3G-DftdqQZ3J2GRdh8oEfWwjnusHemNxk" alt="Akshar &amp; Lily bilingual Devanagari and Latin A logo with red lilies and golden lattice" class="w-full h-full object-contain rounded-sm bg-light-surface-container-lowest" data-stitch-original-src="176f01411b262bc5===../../uploads/a-1-3ce684.png">
+            </div>
+            <div class="flex flex-col justify-between h-full gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                    <span data-design-text-token="label-sm">New Today · 1-of-1</span>
+                  </span>
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$49</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Akshar &amp; Lily</h3>
+                <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Bilingual · Botanical</p>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty mt-1" data-design-text-token="body-md">Devanagari-to-Latin ribbon mark framed by golden jaali geometry and painted crimson lilies. Ideal for cultural ateliers, tea houses, or bilingual publishing.</p>
+              </div>
+              <footer class="flex items-center justify-between gap-3 pt-4 border-t border-light-outline-variant">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SVG · AI · EPS</span>
+                <button type="button" onclick="openPurchaseModal(&#39;Akshar &amp; Lily&#39;, &#39;$49&#39;, &#39;Bilingual · Botanical&#39;)" class="inline-flex items-center justify-center px-5 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-md">Buy Exclusive</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 2: Saffron Lotus -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="today botanical geometric" class="logo-card bg-light-surface-container-lowest rounded-lg p-5 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col justify-between gap-4 hover:-translate-y-0.5 transition-transform duration-surface-enter ease-surface-enter">
+            <div class="protected-preview relative aspect-square w-full rounded-DEFAULT bg-light-surface-container-low overflow-hidden flex items-center justify-center p-4" oncontextmenu="return false">
+              <svg aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full z-10 text-light-on-surface opacity-15" viewBox="0 0 200 200" preserveAspectRatio="none">
+                <g transform="rotate(-24 100 100)" fill="currentColor" font-family="Fira Code, monospace" font-size="10" font-weight="600" letter-spacing="2">
+                  <text x="-10" y="35">KALA MARK · PREVIEW</text>
+                  <text x="10" y="80">KALA MARK · PREVIEW</text>
+                  <text x="-15" y="125">KALA MARK · PREVIEW</text>
+                  <text x="5" y="170">KALA MARK · PREVIEW</text>
+                </g>
+              </svg>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCY4EQZvuMIQG1VcMZ5pi_QpPpkKlunpL0N0iqw4OwOK_BthCJoVAaCrDfGlo1aLH1eMAE3o6g8nWO1Q_G-hI5Pf7kq1Je_3_CxZreDFQAMSCOVsE8WIgF3MvWVaJbRrdMoM8Pp18ij_fKsVZOIgp9MwwAkG8IK7KIoV7M5k-tFV-op663Jdfj6bbAI-ZBFo4Dt_CTbRC2lzSlY2t2vP1tzE0NqyPGPgh2ANCarp7WAREBq9T_-mS9u86Pv" alt="Saffron Lotus geometric botanical logo mark" class="w-full h-full object-contain rounded-sm bg-light-surface-container-lowest" data-stitch-original-src="ef311d877b585035===../../images/logo_saffron_lotus.jpg">
+            </div>
+            <header class="flex items-start justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Saffron Lotus</h3>
+                <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Botanical · Geometric</p>
+              </div>
+              <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$39</span>
+            </header>
+            <footer class="flex items-center justify-between gap-3 pt-2 border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SVG · AI · EPS</span>
+              <button type="button" onclick="openPurchaseModal(&#39;Saffron Lotus&#39;, &#39;$39&#39;, &#39;Botanical · Geometric&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Buy Exclusive</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 3: Solstice Arch -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="geometric" class="logo-card bg-light-surface-container-lowest rounded-lg p-5 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col justify-between gap-4 hover:-translate-y-0.5 transition-transform duration-surface-enter ease-surface-enter">
+            <div class="protected-preview relative aspect-square w-full rounded-DEFAULT bg-light-surface-container-low overflow-hidden flex items-center justify-center p-4" oncontextmenu="return false">
+              <svg aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full z-10 text-light-on-surface opacity-15" viewBox="0 0 200 200" preserveAspectRatio="none">
+                <g transform="rotate(-24 100 100)" fill="currentColor" font-family="Fira Code, monospace" font-size="10" font-weight="600" letter-spacing="2">
+                  <text x="-10" y="35">KALA MARK · PREVIEW</text>
+                  <text x="10" y="80">KALA MARK · PREVIEW</text>
+                  <text x="-15" y="125">KALA MARK · PREVIEW</text>
+                  <text x="5" y="170">KALA MARK · PREVIEW</text>
+                </g>
+              </svg>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZ-BotWlBA6lYDv9a8W5K8kkoiIM9U73j1qU5RuNMfwMIVmasW0haeVVPswxihBfAwPuNP7EfcSbwFWbLcRg3IenoR95-XEw6lp4bz3661yFmjlYxc-REa-Ctg82yumhvBUg-dwdyXyUQPUSLzamk_awFG2gTlLUB-O01eTOF3XK96f5LxDggiqHQS9fsEDxve_3TgIjB4LeDPTFRIEmodwWxhC6SRq2mTS-7CdCPuARvx4mBrXHyzrVqn" alt="Solstice Arch minimalist sun and archway logo" class="w-full h-full object-contain rounded-sm bg-light-surface-container-lowest" data-stitch-original-src="737ffde001d9ba0a===../../images/logo_solstice_arch.jpg">
+            </div>
+            <header class="flex items-start justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Solstice Arch</h3>
+                <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Geometric</p>
+              </div>
+              <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$29</span>
+            </header>
+            <footer class="flex items-center justify-between gap-3 pt-2 border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SVG · AI · EPS</span>
+              <button type="button" onclick="openPurchaseModal(&#39;Solstice Arch&#39;, &#39;$29&#39;, &#39;Geometric&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Buy Exclusive</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 4: Kora Monogram -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="typographic" class="logo-card bg-light-surface-container-lowest rounded-lg p-5 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col justify-between gap-4 hover:-translate-y-0.5 transition-transform duration-surface-enter ease-surface-enter">
+            <div class="protected-preview relative aspect-square w-full rounded-DEFAULT bg-light-surface-container-low overflow-hidden flex items-center justify-center p-4" oncontextmenu="return false">
+              <svg aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full z-10 text-light-on-surface opacity-15" viewBox="0 0 200 200" preserveAspectRatio="none">
+                <g transform="rotate(-24 100 100)" fill="currentColor" font-family="Fira Code, monospace" font-size="10" font-weight="600" letter-spacing="2">
+                  <text x="-10" y="35">KALA MARK · PREVIEW</text>
+                  <text x="10" y="80">KALA MARK · PREVIEW</text>
+                  <text x="-15" y="125">KALA MARK · PREVIEW</text>
+                  <text x="5" y="170">KALA MARK · PREVIEW</text>
+                </g>
+              </svg>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCb-uBfmkb_sbIyHbAy5ebDhcCPaLOD8zo2ZbQ6jlA3oOZ6o3BP1iuqeE8SjJQsiWS_At1hPwNJsOdqVfF1zOusQBMZYmzgkVVP-OxPBLIRVb5koE3K9LNJh14bpRs6qUiPD-tkyHnDN2IZ0ikWBkkMT49F8oCHSJdtFMYJ4WlczOjRhCwexE53NR6LANis5T_HUlDqjVZkon61lpJ-eXLx1Ho9IcEdJMeqbwws1ZvOg3Liat8AV2rD1peTLQ" alt="Kora Monogram interlocking K and M typographic logo" class="w-full h-full object-contain rounded-sm bg-light-surface-container-lowest" data-stitch-original-src="1b7c9681e082b6df===../../images/logo_kora_monogram.jpg">
+            </div>
+            <header class="flex items-start justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Kora Monogram</h3>
+                <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Typographic</p>
+              </div>
+              <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$35</span>
+            </header>
+            <footer class="flex items-center justify-between gap-3 pt-2 border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SVG · AI · EPS</span>
+              <button type="button" onclick="openPurchaseModal(&#39;Kora Monogram&#39;, &#39;$35&#39;, &#39;Typographic&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Buy Exclusive</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 5: Chai Botanica -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="botanical" class="logo-card bg-light-surface-container-lowest rounded-lg p-5 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col justify-between gap-4 hover:-translate-y-0.5 transition-transform duration-surface-enter ease-surface-enter">
+            <div class="protected-preview relative aspect-square w-full rounded-DEFAULT bg-light-surface-container-low overflow-hidden flex items-center justify-center p-4" oncontextmenu="return false">
+              <svg aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full z-10 text-light-on-surface opacity-15" viewBox="0 0 200 200" preserveAspectRatio="none">
+                <g transform="rotate(-24 100 100)" fill="currentColor" font-family="Fira Code, monospace" font-size="10" font-weight="600" letter-spacing="2">
+                  <text x="-10" y="35">KALA MARK · PREVIEW</text>
+                  <text x="10" y="80">KALA MARK · PREVIEW</text>
+                  <text x="-15" y="125">KALA MARK · PREVIEW</text>
+                  <text x="5" y="170">KALA MARK · PREVIEW</text>
+                </g>
+              </svg>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDE0PMPmpDkc3zE-yJbdNiAq_0ZTC4jpCI-HwWX4QBSrZYkNgoTeNq2WCKiC4Dg__c_iUYkEyE7skIRTX_D-06geRGx7m_ozk41NltMG4NDSsReOZGUOzZfBmVokfhXvbInDu6LgAYkTq1g0MWhVGoG-thCQgXWG-cFayrZ5MeDR_FFv5R0DcK69p7AWw9dosDiTi3swyzDOLTucc2XGQXBOfkYBsMBLCnHeRCBKRDtu-FhJPFCnaSL_AqKDg" alt="Chai Botanica cardamom and tea leaf circular emblem" class="w-full h-full object-contain rounded-sm bg-light-surface-container-lowest" data-stitch-original-src="1ff7d58477a483d9===../../images/logo_chai_botanica.jpg">
+            </div>
+            <header class="flex items-start justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Chai Botanica</h3>
+                <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Botanical</p>
+              </div>
+              <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$45</span>
+            </header>
+            <footer class="flex items-center justify-between gap-3 pt-2 border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SVG · AI · EPS</span>
+              <button type="button" onclick="openPurchaseModal(&#39;Chai Botanica&#39;, &#39;$45&#39;, &#39;Botanical&#39;)" class="inline-flex items-center justify-center px-4 py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Buy Exclusive</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 6: Amber Press (spans 2 columns on lg? No, 6 cards total: Card 1 is 2 cols, Cards 2-6 are 1 col each -> Row 1: Card 1 (2) + Card 2 (1) = 3 cols; Row 2: Card 3 (1) + Card 4 (1) + Card 5 (1) = 3 cols; Wait: Card 6 would sit alone in Row 3 if 6 cards! Let's make Card 6 span 3 or make Card 6 a 2-col wide card or keep 5 cards? No, let's make Card 6 span 3? Even better: in a 3-col grid, if Card 1 spans 2 cols and Card 6 spans 2 cols, wait: Row 1 = Card 1 (2) + Card 2 (1); Row 2 = Card 3 (1) + Card 4 (1) + Card 5 (1); Row 3 = Card 6 (3) or we make Card 5 (1) + Card 6 (2)! Yes! Card 5 is 1 col and Card 6 spans 2 cols on lg so every row is 100% balanced with zero empty trailing tracks!) -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="geometric typographic" class="logo-card lg:col-span-3 bg-light-surface-container-lowest rounded-lg p-6 shadow-[0_8px_24px_rgba(28,28,25,0.06)] grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-center hover:-translate-y-0.5 transition-transform duration-surface-enter ease-surface-enter">
+            <div class="protected-preview relative aspect-square w-full rounded-DEFAULT bg-light-surface-container-low overflow-hidden flex items-center justify-center p-4" oncontextmenu="return false">
+              <svg aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full z-10 text-light-on-surface opacity-15" viewBox="0 0 200 200" preserveAspectRatio="none">
+                <g transform="rotate(-24 100 100)" fill="currentColor" font-family="Fira Code, monospace" font-size="10" font-weight="600" letter-spacing="2">
+                  <text x="-10" y="35">KALA MARK · PREVIEW</text>
+                  <text x="10" y="80">KALA MARK · PREVIEW</text>
+                  <text x="-15" y="125">KALA MARK · PREVIEW</text>
+                  <text x="5" y="170">KALA MARK · PREVIEW</text>
+                </g>
+              </svg>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlliCwp-p0Zi-KGityJ9nQjzieMMv-OiiMJg8SUE_oU7J8laUdrh3zUzB5PA_KDtpsqcIZ01XSwcbYPftYSywWoz2JskV28aaAtrhZqdom7Im3A-DBCJjgfmyRVtwPQyA2nraI2vbaDZhkQoU8x8zD9pAg7XnKqH_E5dyN-lfAH6dHwThzgH9-msEbrUQRlyYlw08ioOJmUDPa0pYsOzJEjBwLQLemINEkvHjbpG31jiHuntEYarWpNkA" alt="Amber Press geometric book and nib diamond emblem" class="w-full h-full object-contain rounded-sm bg-light-surface-container-lowest" data-stitch-original-src="c151afafa1ce74dd===../../images/logo_amber_press.jpg">
+            </div>
+            <div class="md:col-span-2 flex flex-col justify-between h-full gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-sm">
+                    <span data-design-text-token="label-sm">Editorial Pick</span>
+                  </span>
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$59</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Amber Press</h3>
+                <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Geometric · Typographic</p>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty mt-1" data-design-text-token="body-md">Symmetrical nib-and-folio diamond mark crafted for independent publishers, journals, and boutique bookstores.</p>
+              </div>
+              <footer class="flex items-center justify-between gap-3 pt-4 border-t border-light-outline-variant">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SVG · AI · EPS</span>
+                <button type="button" onclick="openPurchaseModal(&#39;Amber Press&#39;, &#39;$59&#39;, &#39;Geometric · Typographic&#39;)" class="inline-flex items-center justify-center px-5 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-md">Buy Exclusive</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Process Strip -->
+      <section id="how-it-works" class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">From gallery to your brand in 48 hours</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">Every ready-made logo includes custom wordmark pairing and full ownership transfer.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-6 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col gap-3 h-full">
+              <header class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Claim Your Mark</h3>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">Step 1</span>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Select any available mark and complete checkout. It is immediately marked sold and removed from public sale.</p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-6 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col gap-3 h-full">
+              <header class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Wordmark Adaptation</h3>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">24h</span>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Share your business name and palette preference. We typeset a balanced lockup and send a proof for approval.</p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-6 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col gap-3 h-full">
+              <header class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Full Vector Handover</h3>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">48h</span>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Download editable SVG, AI, EPS, and high-res PNG files with full commercial usage rights for your brand.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Personalized Custom Design & 1-on-1 Consultation + Preference Sheet -->
+      <section id="commissions" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Column: 1-on-1 Consultation & Custom Sprint Info -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Personalized Custom Design · $149 / ₹11,999</span>
+            <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Need a logo designed 1-on-1 with you?</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Fill out the preference sheet to book a personal consultation session. We&#39;ll discuss your brand story together and craft a custom mark from scratch.</p>
+
+            <ul class="flex flex-col gap-3 pt-2">
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">video_call</span>
+                <span data-design-text-token="body-md">1-on-1 Consultation Session (30 min call)</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">palette</span>
+                <span data-design-text-token="body-md">3 original concepts + 2 revision rounds</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">verified</span>
+                <span data-design-text-token="body-md">Full SVG, AI, EPS files &amp; commercial rights</span>
+              </li>
+            </ul>
+
+            <div class="pt-4 border-t border-light-outline-variant flex items-center gap-2 text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">mail</span>
+              <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">Direct support: hellos@kalamark.info</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Client Preference Sheet -->
+          <div class="lg:col-span-7 bg-light-surface-container-lowest rounded-lg p-6 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Client Preference Sheet</h3>
+              <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Includes 1 Consultation</span>
+            </div>
+
+            <form id="preference-sheet-form" onsubmit="handlePreferenceSubmit(event)" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Brand / Startup Name</span>
+                  <input type="text" required placeholder="e.g. Kaveri Botanicals" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Your Email</span>
+                  <input type="email" required placeholder="founder@brand.com" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Preferred Logo Style</span>
+                  <select class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option>Bilingual / Cultural</option>
+                    <option>Botanical / Organic</option>
+                    <option>Geometric / Minimal</option>
+                    <option>Typographic / Monogram</option>
+                  </select>
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">1-on-1 Consultation Slot</span>
+                  <select class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option>Morning (10 AM – 1 PM IST)</option>
+                    <option>Afternoon (2 PM – 5 PM IST)</option>
+                    <option>Evening (6 PM – 9 PM IST)</option>
+                  </select>
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Preferred Color Palette &amp; Industry</span>
+                <input type="text" required placeholder="e.g. Crimson &amp; Gold for an artisanal tea brand" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Your Requirements &amp; Brand Story</span>
+                <textarea rows="3" required placeholder="Share symbols you like, target audience, and where you will use the logo..." class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+              </label>
+
+              <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_available</span>
+                <span data-design-text-token="label-lg">Book 1-on-1 Consultation &amp; Submit Sheet</span>
+              </button>
+            </form>
+
+            <p id="preference-confirmation" hidden class="font-body text-body-md text-light-tertiary bg-light-surface-container-low p-3.5 rounded-DEFAULT" data-design-text-token="body-md">Preference sheet &amp; 1-on-1 consultation request received! We&#39;ll email your session link within 24 hours from hellos@kalamark.info.</p>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Kala Mark Studio — Original logos, sold once.</p>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">hellos@kalamark.info</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Purchase / Wordmark Modal -->
+  <div id="purchase-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center bg-light-on-surface/50 p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="purchase-modal-title">
+    <div class="bg-light-surface-container-lowest rounded-lg max-w-lg w-full p-6 shadow-[0_8px_24px_rgba(28,28,25,0.16)] flex flex-col gap-gutter-md">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modal-category" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Category</span>
+          <h3 id="purchase-modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Logo Title</h3>
+        </div>
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" onclick="closeModals()" aria-label="Close dialog" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="p-4 rounded-DEFAULT bg-light-surface-container-low flex items-center justify-between">
+        <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Exclusive 1-of-1 Commercial License</span>
+        <span id="modal-price" class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$49</span>
+      </div>
+
+      <form onsubmit="handleOrderSubmit(event)" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Your Brand Name (for free wordmark adaptation)</span>
+          <input type="text" required placeholder="e.g. Vana Roasters" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Email for Vector Files</span>
+          <input type="email" required placeholder="founder@brand.com" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+        <button type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Complete Exclusive Purchase</span>
+        </button>
+      </form>
+      <p id="modal-confirmation" hidden class="font-body text-body-md text-light-tertiary bg-light-surface-container-low p-3 rounded-DEFAULT" data-design-text-token="body-md">Reservation received! Check your inbox for the checkout link and wordmark proof timeline.</p>
+    </div>
+  </div>
+
+  <!-- Interactive Custom Commission Modal -->
+  <div id="commission-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center bg-light-on-surface/50 p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="commission-modal-title">
+    <div class="bg-light-surface-container-lowest rounded-lg max-w-lg w-full p-6 shadow-[0_8px_24px_rgba(28,28,25,0.16)] flex flex-col gap-gutter-md">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">2-Week Sprint · $149</span>
+          <h3 id="commission-modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Book a Custom Logo</h3>
+        </div>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" onclick="closeModals()" aria-label="Close dialog" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <form onsubmit="handleCommissionSubmit(event)" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Studio or Brand Name</span>
+          <input type="text" required placeholder="e.g. Kaveri Botanicals" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Brief Notes</span>
+          <textarea rows="3" required placeholder="Tell us about your audience, style references, and launch date..." class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+        </label>
+        <button type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Send Custom Brief</span>
+        </button>
+      </form>
+      <p id="commission-confirmation" hidden class="font-body text-body-md text-light-tertiary bg-light-surface-container-low p-3 rounded-DEFAULT" data-design-text-token="body-md">Brief sent! We will reply within 24 hours with kickoff dates.</p>
+    </div>
+  </div>
+
+  <!-- Interactive Publish Daily Drop Modal -->
+  <div id="upload-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center bg-light-on-surface/50 p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="upload-modal-title">
+    <div class="bg-light-surface-container-lowest rounded-lg max-w-lg w-full p-6 shadow-[0_8px_24px_rgba(28,28,25,0.16)] flex flex-col gap-gutter-md">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Studio Publisher · Daily Drop</span>
+          <h3 id="upload-modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Add Daily Logo Design</h3>
+        </div>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" onclick="closeModals()" aria-label="Close dialog" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <form onsubmit="handleUploadSubmit(event)" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Logo Title</span>
+          <input id="drop-title" type="text" required placeholder="e.g. Marigold Crest" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Style Category</span>
+            <select id="drop-category" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="botanical">Botanical</option>
+              <option value="geometric">Geometric</option>
+              <option value="typographic">Typographic</option>
+              <option value="bilingual">Bilingual</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Exclusive Price (USD)</span>
+            <input id="drop-price" type="number" min="15" step="1" value="39" required class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2.5 font-mono text-mono-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </div>
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Logo Artwork (PNG, JPG, SVG)</span>
+          <input id="drop-file" type="file" accept="image/*" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-body text-body-md text-light-on-surface file:mr-3 file:rounded-sm file:border-0 file:bg-light-primary file:px-3 file:py-1.5 file:font-label file:text-label-md file:text-light-on-primary">
+        </label>
+        <button type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Publish to Today&#39;s Drop</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="ef311d877b585035===../../images/logo_saffron_lotus.jpg">
+    const filterButtons = document.querySelectorAll('.filter-chip');
+    const logoGrid = document.getElementById('logo-grid');
+    const visibleCountEl = document.getElementById('visible-count');
+    const allCountBadge = document.getElementById('all-count-badge');
+    const todayCountBadge = document.getElementById('today-count-badge');
+    let activeFilter = 'all';
+
+    function applyFilter(filter) {
+      activeFilter = filter;
+      const cards = document.querySelectorAll('.logo-card');
+      let shown = 0;
+      let todayTotal = 0;
+      cards.forEach((card) => {
+        const categories = (card.getAttribute('data-category') || '').split(' ');
+        if (categories.includes('today')) todayTotal += 1;
+        const match = filter === 'all' || categories.includes(filter);
+        card.hidden = !match;
+        if (match) shown += 1;
+      });
+      allCountBadge.textContent = String(cards.length);
+      todayCountBadge.textContent = String(todayTotal);
+      visibleCountEl.textContent = `Showing ${shown} of ${cards.length} marks`;
+    }
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        filterButtons.forEach((b) => {
+          const isSelected = b === btn;
+          b.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          if (isSelected) {
+            b.className = 'filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change';
+          } else {
+            b.className = 'filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change';
+          }
+        });
+        applyFilter(filter);
+      });
+    });
+
+    function openPurchaseModal(title, price, category) {
+      document.getElementById('purchase-modal-title').textContent = title;
+      document.getElementById('modal-price').textContent = price;
+      document.getElementById('modal-category').textContent = category;
+      document.getElementById('modal-confirmation').hidden = true;
+      document.getElementById('purchase-modal').hidden = false;
+    }
+
+    function openCommissionModal() {
+      document.getElementById('commission-confirmation').hidden = true;
+      document.getElementById('commission-modal').hidden = false;
+    }
+
+    function openUploadModal() {
+      document.getElementById('upload-modal').hidden = false;
+    }
+
+    function closeModals() {
+      document.getElementById('purchase-modal').hidden = true;
+      document.getElementById('commission-modal').hidden = true;
+      document.getElementById('upload-modal').hidden = true;
+    }
+
+    function handleOrderSubmit(e) {
+      e.preventDefault();
+      document.getElementById('modal-confirmation').hidden = false;
+    }
+
+    function handleCommissionSubmit(e) {
+      e.preventDefault();
+      document.getElementById('commission-confirmation').hidden = false;
+    }
+
+    function handlePreferenceSubmit(e) {
+      e.preventDefault();
+      document.getElementById('preference-confirmation').hidden = false;
+      e.target.reset();
+    }
+
+    function handleUploadSubmit(e) {
+      e.preventDefault();
+      const title = document.getElementById('drop-title').value.trim();
+      const category = document.getElementById('drop-category').value;
+      const categoryLabel = category.charAt(0).toUpperCase() + category.slice(1);
+      const price = '$' + document.getElementById('drop-price').value;
+      const fileInput = document.getElementById('drop-file');
+      const fallbackSrc = 'https://lh3.googleusercontent.com/aida/ALJJyrCY4EQZvuMIQG1VcMZ5pi_QpPpkKlunpL0N0iqw4OwOK_BthCJoVAaCrDfGlo1aLH1eMAE3o6g8nWO1Q_G-hI5Pf7kq1Je_3_CxZreDFQAMSCOVsE8WIgF3MvWVaJbRrdMoM8Pp18ij_fKsVZOIgp9MwwAkG8IK7KIoV7M5k-tFV-op663Jdfj6bbAI-ZBFo4Dt_CTbRC2lzSlY2t2vP1tzE0NqyPGPgh2ANCarp7WAREBq9T_-mS9u86Pv';
+
+      const insertCard = (imgSrc) => {
+        const article = document.createElement('article');
+        article.setAttribute('data-component-id', 'card-action');
+        article.setAttribute('data-component-type', 'card');
+        article.setAttribute('data-component-variant', 'action');
+        article.setAttribute('data-category', `today ${category}`);
+        article.className = 'logo-card bg-light-surface-container-lowest rounded-lg p-5 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col justify-between gap-4 hover:-translate-y-0.5 transition-transform duration-surface-enter ease-surface-enter';
+        article.innerHTML = `
+          <div class="aspect-square w-full rounded-DEFAULT bg-light-surface-container-low overflow-hidden flex items-center justify-center p-4">
+            <img src="${imgSrc}" alt="${title} logo mark" class="w-full h-full object-contain rounded-sm bg-light-surface-container-lowest">
+          </div>
+          <header class="flex items-start justify-between gap-3">
+            <div class="flex flex-col gap-1">
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg"></h3>
+              <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">New Today · ${categoryLabel}</p>
+            </div>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">${price}</span>
+          </header>
+          <footer class="flex items-center justify-between gap-3 pt-2 border-t border-light-outline-variant">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SVG · AI · EPS</span>
+            <button type="button" class="inline-flex items-center justify-center px-4 py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Buy Exclusive</span>
+            </button>
+          </footer>
+        `;
+        article.querySelector('h3').textContent = title;
+        article.querySelector('button').addEventListener('click', () => openPurchaseModal(title, price, categoryLabel));
+        logoGrid.prepend(article);
+        applyFilter(activeFilter);
+        closeModals();
+        e.target.reset();
+      };
+
+      if (fileInput.files && fileInput.files[0]) {
+        const reader = new FileReader();
+        reader.onload = (ev) => insertCard(ev.target.result);
+        reader.readAsDataURL(fileInput.files[0]);
+      } else {
+        insertCard(fallbackSrc);
+      }
+    }
+  </script>
+
+
+</body></html>

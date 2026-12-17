@@ -1,0 +1,489 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kala Mark — User Dashboard &amp; Purchased Logos</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c2098eee761a2b92===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D99B26',
+        'light-primary': '#950A1A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B8292F',
+        'light-on-primary-container': '#FFD3D0',
+        'light-secondary': '#7F5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDBA45',
+        'light-on-secondary-container': '#6F4B00',
+        'light-tertiary': '#005161',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006B7F',
+        'light-on-tertiary-container': '#9EE9FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#FFDAD7',
+        'light-on-surface-variant': '#5A403F',
+        'light-outline': '#8E706E',
+        'light-outline-variant': '#E2BEBC',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#FFB3AF',
+        'dark-primary': '#FFB3AF',
+        'dark-on-primary': '#68000D',
+        'dark-primary-container': '#B8292F',
+        'dark-on-primary-container': '#FFD3D0',
+        'dark-secondary': '#FDBA45',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#C08508',
+        'dark-on-secondary-container': '#342100',
+        'dark-tertiary': '#84D2E8',
+        'dark-on-tertiary': '#003641',
+        'dark-tertiary-container': '#006B7F',
+        'dark-on-tertiary-container': '#9EE9FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#5A403F',
+        'dark-on-surface-variant': '#E2BEBC',
+        'dark-outline': '#A98987',
+        'dark-outline-variant': '#5A403F',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#B4262D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-md': ['42px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Site Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="../logo-studio-home/LogoStudioHome.html" class="flex items-center gap-gutter-sm text-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+          <svg class="w-8 h-8 text-light-primary" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="28" height="28" rx="8" stroke="currentColor" stroke-width="2.5"></rect>
+            <path d="M10 22L16 10L22 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="16" cy="18" r="2" fill="#D99B26"></circle>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Kala Mark</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Primary">
+          <a href="../logo-studio-home/LogoStudioHome.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Logo Shop</a>
+          <a href="UserDashboard.html" aria-current="page" class="font-label text-label-lg text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">My Logos</a>
+          <a href="../cart-checkout/CartCheckout.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Cart (2)</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="hidden sm:flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-light-surface-container-low">
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Account active" class="inline-block w-2.5 h-2.5 rounded-full bg-light-primary"></span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">founder@brand.com</span>
+          </div>
+          <!-- COMPONENT: button-primary -->
+          <a href="../logo-studio-home/LogoStudioHome.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 md:px-5 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Browse New Drops</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-section flex flex-col gap-section">
+
+      <!-- Dashboard Header & Glanceable Metrics -->
+      <section class="flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Founder Workspace · Akshar Botanicals LLC</span>
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">Your brand vault &amp; orders</h1>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">Access your exclusive 1-of-1 logo source files, approve wordmark proofs, and download your usage rights receipt.</p>
+        </div>
+
+        <!-- 3 Glanceable Metric Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-6 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Purchased Logos</span>
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">verified</span>
+            </header>
+            <div class="flex items-center justify-between gap-2 pt-1">
+              <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">2</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">1-of-1 Exclusive</span>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-6 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Custom Sprint</span>
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">draw</span>
+            </header>
+            <div class="flex items-center justify-between gap-2 pt-1">
+              <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">1 Active</span>
+              <span class="font-mono text-mono-sm text-light-tertiary" data-design-text-token="mono-sm">Concepts in review</span>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-6 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total Invested</span>
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">receipt_long</span>
+            </header>
+            <div class="flex items-center justify-between gap-2 pt-1">
+              <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">$237</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Full usage rights</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Purchased Logos Vault -->
+      <section class="flex flex-col gap-gutter-lg" aria-label="Purchased logos">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Purchased Logos</h2>
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter purchased logos">
+            <button type="button" data-vault-filter="all" aria-pressed="true" onclick="filterVault(&#39;all&#39;, this)" class="vault-chip px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">All (2)</span>
+            </button>
+            <button type="button" data-vault-filter="ready" aria-pressed="false" onclick="filterVault(&#39;ready&#39;, this)" class="vault-chip px-4 py-2 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Files Ready</span>
+            </button>
+            <button type="button" data-vault-filter="proof" aria-pressed="false" onclick="filterVault(&#39;proof&#39;, this)" class="vault-chip px-4 py-2 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Proof Review</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Purchased Logo 1: Akshar & Lily -->
+          <article data-vault-status="ready" class="vault-card bg-light-surface-container-lowest rounded-lg p-6 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col sm:flex-row gap-gutter-lg items-start">
+              <div class="w-32 h-32 shrink-0 rounded-DEFAULT bg-light-surface-container-low p-3 flex items-center justify-center overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6ae1AHJXg2OVkfH1kW4DfnjnRtICaw4Rl97S54kk9sJcrk2AE_Ghx-NxRZsuSrXxRcktH09-DgXBVxZfRYEIsigNqKIFkDzp8YhTYNmP3fDtet-wM4Np903n2AKDEaE-gIFLZASttJP2sdRcK6bkhI2GTNC-pE1zPUSaxPchsR3YhxSkOGqugaenp1kErpn5cDUnKwOzy_VnG_AN43GQy3C3G-DftdqQZ3J2GRdh8oEfWwjnusHemNxk" alt="Akshar &amp; Lily exclusive logo" class="w-full h-full object-contain rounded-sm bg-light-surface-container-lowest" data-stitch-original-src="176f01411b262bc5===../../uploads/a-1-3ce684.png">
+              </div>
+              <div class="flex-1 flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Files Ready</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Order #KM-4821</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Akshar &amp; Lily</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Wordmark: <strong class="text-light-on-surface">Akshar Botanicals</strong></p>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">$49 · Full Commercial Rights</span>
+              </div>
+            </div>
+
+            <footer class="pt-4 border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex flex-wrap items-center gap-2">
+                <button type="button" onclick="showToast(&#39;Preparing SVG vector package for Akshar &amp; Lily...&#39;)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-mono text-mono-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                  <span data-design-text-token="mono-sm">SVG</span>
+                </button>
+                <button type="button" onclick="showToast(&#39;Preparing Adobe Illustrator (.AI) source...&#39;)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-DEFAULT bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-mono text-mono-sm hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="mono-sm">AI</span>
+                </button>
+                <button type="button" onclick="showToast(&#39;Preparing EPS print master...&#39;)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-DEFAULT bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-mono text-mono-sm hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="mono-sm">EPS</span>
+                </button>
+              </div>
+              <button type="button" onclick="showToast(&#39;Opening 1-of-1 usage rights receipt...&#39;)" class="inline-flex items-center gap-1.5 font-label text-label-md text-light-primary hover:underline">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+                <span data-design-text-token="label-md">Usage Receipt</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Purchased Logo 2: Saffron Lotus -->
+          <article data-vault-status="proof" class="vault-card bg-light-surface-container-lowest rounded-lg p-6 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col sm:flex-row gap-gutter-lg items-start">
+              <div class="w-32 h-32 shrink-0 rounded-DEFAULT bg-light-surface-container-low p-3 flex items-center justify-center overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCY4EQZvuMIQG1VcMZ5pi_QpPpkKlunpL0N0iqw4OwOK_BthCJoVAaCrDfGlo1aLH1eMAE3o6g8nWO1Q_G-hI5Pf7kq1Je_3_CxZreDFQAMSCOVsE8WIgF3MvWVaJbRrdMoM8Pp18ij_fKsVZOIgp9MwwAkG8IK7KIoV7M5k-tFV-op663Jdfj6bbAI-ZBFo4Dt_CTbRC2lzSlY2t2vP1tzE0NqyPGPgh2ANCarp7WAREBq9T_-mS9u86Pv" alt="Saffron Lotus exclusive logo" class="w-full h-full object-contain rounded-sm bg-light-surface-container-lowest" data-stitch-original-src="ef311d877b585035===../../images/logo_saffron_lotus.jpg">
+              </div>
+              <div class="flex-1 flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">Wordmark Proof Ready</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Order #KM-4821</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Saffron Lotus</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Wordmark: <strong class="text-light-on-surface">Lotus Tea House</strong></p>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">$39 · Awaiting your approval</span>
+              </div>
+            </div>
+
+            <footer class="pt-4 border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex flex-wrap items-center gap-2">
+                <button type="button" onclick="approveProof(this)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>
+                  <span data-design-text-token="label-md">Approve Proof</span>
+                </button>
+                <button type="button" onclick="showToast(&#39;Revision note dialog opened for Saffron Lotus.&#39;)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-DEFAULT bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-md">Request Revision</span>
+                </button>
+              </div>
+              <div class="flex items-center gap-1.5 text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">lock</span>
+                <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">Downloads unlock after approval</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Active Custom Commission Tracker -->
+      <section class="bg-light-surface-container-low rounded-xl p-gutter-xl border border-light-outline-variant flex flex-col gap-gutter-lg" aria-label="Custom commission progress">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div>
+            <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Custom Identity Sprint · $149</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Kaveri Botanicals — Concept Review</h2>
+          </div>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Est. completion: Dec 24</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+          <div class="bg-light-surface-container-lowest rounded-DEFAULT p-4 flex items-center gap-3">
+            <span class="material-symbols-outlined text-title-lg text-light-tertiary" aria-hidden="true">check_circle</span>
+            <div>
+              <p class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">1. Brief &amp; Discovery</p>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Completed Dec 12</span>
+            </div>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-DEFAULT p-4 border border-light-primary flex items-center gap-3">
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">palette</span>
+            <div>
+              <p class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">2. Three Logo Concepts</p>
+              <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Ready for feedback</span>
+            </div>
+          </div>
+          <div class="bg-light-surface-container rounded-DEFAULT p-4 flex items-center gap-3">
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant" aria-hidden="true">folder_zip</span>
+            <div>
+              <p class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">3. Final Vector Suite</p>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Pending approval</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Order History & Invoices Table + Account Settings -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Order History &amp; Invoices</h2>
+          <div class="bg-light-surface-container-lowest rounded-lg shadow-[0_8px_24px_rgba(28,28,25,0.06)] overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                  <th class="py-3.5 px-4 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Order</th>
+                  <th class="py-3.5 px-4 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Date</th>
+                  <th class="py-3.5 px-4 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Items</th>
+                  <th class="py-3.5 px-4 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Method</th>
+                  <th class="py-3.5 px-4 font-label text-label-md text-light-on-surface-variant text-right" data-design-text-token="label-md">Amount</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr>
+                  <td class="py-3.5 px-4 font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">#KM-4821</td>
+                  <td class="py-3.5 px-4 font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Dec 17, 2026</td>
+                  <td class="py-3.5 px-4 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Akshar &amp; Lily, Saffron Lotus</td>
+                  <td class="py-3.5 px-4 font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Card •••• 3456</td>
+                  <td class="py-3.5 px-4 font-mono text-mono-md text-light-on-surface text-right tabular-nums" data-design-text-token="mono-md">$88</td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-4 font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">#KM-4790</td>
+                  <td class="py-3.5 px-4 font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Dec 12, 2026</td>
+                  <td class="py-3.5 px-4 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Custom Identity Sprint (Kaveri)</td>
+                  <td class="py-3.5 px-4 font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">UPI · okaxis</td>
+                  <td class="py-3.5 px-4 font-mono text-mono-md text-light-on-surface text-right tabular-nums" data-design-text-token="mono-md">$149</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Account & Licensing Settings -->
+        <aside class="lg:col-span-4 bg-light-surface-container-lowest rounded-lg p-6 shadow-[0_8px_24px_rgba(28,28,25,0.06)] flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Licensing Profile</h2>
+          <form onsubmit="handleProfileSave(event)" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Delivery Email</span>
+              <input type="email" value="founder@brand.com" required class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low px-3.5 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Default Copyright Entity</span>
+              <input type="text" value="Akshar Botanicals LLC" required class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low px-3.5 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <button type="submit" class="inline-flex items-center justify-center px-5 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Save Licensing Details</span>
+            </button>
+          </form>
+        </aside>
+      </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Kala Mark Studio — Original logos, sold once.</p>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">hellos@kalamark.info</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Toast Feedback Banner -->
+  <div id="dashboard-toast" hidden role="status" class="fixed bottom-6 right-6 z-50 bg-light-inverse-surface text-light-inverse-on-surface px-5 py-3 rounded-DEFAULT shadow-[0_8px_24px_rgba(28,28,25,0.2)] flex items-center gap-2">
+    <span class="material-symbols-outlined text-title-md text-light-inverse-primary" aria-hidden="true">check_circle</span>
+    <span id="toast-message" class="font-body text-body-md" data-design-text-token="body-md">Action completed.</span>
+  </div>
+
+  <script>
+    function filterVault(status, activeBtn) {
+      document.querySelectorAll('.vault-chip').forEach((btn) => {
+        const isSelected = btn === activeBtn;
+        btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+        if (isSelected) {
+          btn.className = 'vault-chip px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change';
+        } else {
+          btn.className = 'vault-chip px-4 py-2 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change';
+        }
+      });
+
+      document.querySelectorAll('.vault-card').forEach((card) => {
+        card.hidden = status !== 'all' && card.getAttribute('data-vault-status') !== status;
+      });
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('dashboard-toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { toast.hidden = true; }, 3200);
+    }
+
+    function approveProof(btn) {
+      const card = btn.closest('.vault-card');
+      card.setAttribute('data-vault-status', 'ready');
+      showToast('Proof approved! Generating SVG, AI, and EPS files.');
+    }
+
+    function handleProfileSave(e) {
+      e.preventDefault();
+      showToast('Licensing profile updated.');
+    }
+  </script>
+
+
+</body></html>
